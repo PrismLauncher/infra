@@ -31,11 +31,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796393448,
-        "narHash": "sha256-sy1t9GYjH19WYAX3NYPno9NGZ8RTJLwBBfyu710da38=",
+        "lastModified": 1796461688,
+        "narHash": "sha256-3RA2CbVAmtCVX/Y+xd8yP2BqBVo1mWwb8xfyX+2Zl/g=",
         "owner": "PrismLauncher",
         "repo": "meta",
-        "rev": "cd2028b61956b424b418d864d65d227bff252f2c",
+        "rev": "a3b23d1db9a6baa73b009c5b3bdb47c92c3dcebc",
         "type": "github"
       },
       "original": {
@@ -131,11 +131,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795608474,
-        "narHash": "sha256-CwC7f1DripMBQjB7BozobprSYiA8Cn9rz8vsBthWJwk=",
+        "lastModified": 1795742716,
+        "narHash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk=",
         "owner": "cachix",
         "repo": "git-hooks.nix",
-        "rev": "5c6bf7c418b4abf003e6d00d231e87f5e6ad5230",
+        "rev": "26f3f17f0d64137a569aa30ad953a59ab6662be2",
         "type": "github"
       },
       "original": {
