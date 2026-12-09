@@ -31,11 +31,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796738801,
-        "narHash": "sha256-AARUvkBD1t8C8vJsA9iSefsTo+JKuOvh/brvdp8n+2s=",
+        "lastModified": 1796801408,
+        "narHash": "sha256-z501XKNfhzEvs3yE9ay8rGY/caa+sv8kqps1RuSspHU=",
         "owner": "PrismLauncher",
         "repo": "meta",
-        "rev": "a64e39ee241a11be53d9d8a88be14cddea256f03",
+        "rev": "979d848fa496780c00733f84b73ed12486e6639a",
         "type": "github"
       },
       "original": {
@@ -283,11 +283,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "github"
       },
       "original": {
@@ -304,11 +304,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796696096,
-        "narHash": "sha256-Qdfk4wAfjYxFQbnPcRtCyXM6j2fckWHPjI4+u8naTOU=",
+        "lastModified": 1796795221,
+        "narHash": "sha256-sJqVL1ITYFsqXcjmSUqHIoEidLZHAO86LihyjVGrVoQ=",
         "owner": "PrismLauncher",
         "repo": "refraction",
-        "rev": "e370556dbb04d006268f3c101c9e4bdcf561b63d",
+        "rev": "702f9e12f4dce169aa46a7aee17fb9c45a24463b",
         "type": "github"
       },
       "original": {
