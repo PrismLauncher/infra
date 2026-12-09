@@ -31,11 +31,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796801408,
-        "narHash": "sha256-z501XKNfhzEvs3yE9ay8rGY/caa+sv8kqps1RuSspHU=",
+        "lastModified": 1796825778,
+        "narHash": "sha256-uLCXJM/pC7hNWcmDpxzYJbOQL/AyiNEFSPPPL/cWWaA=",
         "owner": "PrismLauncher",
         "repo": "meta",
-        "rev": "979d848fa496780c00733f84b73ed12486e6639a",
+        "rev": "da6d26e9df71696b52bfa0abe2ba1e1a6e5516b2",
         "type": "github"
       },
       "original": {
