@@ -283,11 +283,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -304,11 +304,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796875845,
-        "narHash": "sha256-sdy0nIqawdCh2I04q6fqusoGaj6mh6G3F0/zmZNraLg=",
+        "lastModified": 1797033743,
+        "narHash": "sha256-zkr5YP2hzELScc4SAlnqYCE4v7jt/vOjhlM5f5EEvIE=",
         "owner": "PrismLauncher",
         "repo": "refraction",
-        "rev": "46bba7897ba7605c66c021510bd0b523ed142b22",
+        "rev": "3180020092a2b7cc7f16612cf333f0b3b033d426",
         "type": "github"
       },
       "original": {
